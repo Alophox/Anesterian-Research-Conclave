@@ -94,7 +94,7 @@ return {
           --Visuals
           sizeInUnits = .1,         --Controls laser width, 
           lifetime = .5,            --Controls how long the laser lasts,
-          impactSize = weaponStats.missile.baseAOE * weaponStats.rangeMult[weaponConst.size],          --For LASERS, TESLA, controls the size of the impact effect.
+          impactSize = weaponStats.missile.baseAOE * weaponStats.rangeMult[weaponConst.size]*1.2,          --For LASERS, TESLA, controls the size of the impact effect.
           impactDuration = 0.5,    --Seconds, controls how long the impact effect lasts.
           disableImpactEffect = false,  --As on the tin.
           disableImpactFlash = true,    --Prevents the bright white explosion core.
