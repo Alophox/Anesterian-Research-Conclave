@@ -171,7 +171,7 @@ return {
 	-- 🟨 RESOURCE GENERATOR AND STORAGE CONFIGURATION
 	isGenerator        = true,
 	resourceGeneration = {
-		matter = .5, 	-- float: Matter generation per second
+		matter = .4, 	-- float: Matter generation per second
 		energy = .1, 	-- float: Energy generation per second
 		phase  = 0 	-- float: Phase generation per second
 	},
