@@ -193,7 +193,7 @@ return {
 			perceivedHealthMin = 0,
 			perceivedArmourMax = 0, 			--Good for most units with scoreForArmour. If you have 20 damage don't worry if the target has more than 20 armour because it makes no difference you're doing no damage anyway.
 			perceivedArmourMin = 0, 			--Good for most units with scoreForArmour. If you have 20 piercing, you don't care if a target has less armour than that because you pierce it, only it if has more.
-			perceivedDistanceMin = 5, 		--Clamps the score for distance. Good in general. Keep at a fraction of your maximumDistance. Once a target is within normal firing range it's good to keep the target and not prioritise other things just because they're closer.
+			perceivedDistanceMin = 1, 		--Clamps the score for distance. Good in general. Keep at a fraction of your maximumDistance. Once a target is within normal firing range it's good to keep the target and not prioritise other things just because they're closer.
 
 			-- Target class priority.
 			-- Vital for unit behaviour. -1 = ignore.
