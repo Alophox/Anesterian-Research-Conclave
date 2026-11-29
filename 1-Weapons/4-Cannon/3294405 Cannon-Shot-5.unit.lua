@@ -142,7 +142,7 @@ return {
 		phaseBlockFraction = 0,               -- float: How much Phase is used to block damage. I don't think this works. 
 		
 		lifetime = weaponStats.cannon.baseRange * weaponStats.overShootMult * weaponStats.rangeMult[weaponConst.size] / weaponStats.cannon.velocity,                         -- float: How long in seconds before this unit self-destructs. (drones, missiles, bullets)
-		explodeOnTimeout = false,             -- Was it a peaceful death?
+		explodeOnTimeout = true,             -- Was it a peaceful death?
 
 		explosionType = "FLAK",          	-- string enum: EXPLOSION \ EXPLOSION_LOWPOLY \ SHOCKWAVE \ FLASH \ FLAK \ SPARKS (railgun bullet) \ FISHEXPLOSION \ WARP \ NONE \ VOLTJUMP
 		explosionVolatility = 0,            	-- float: 1000 * unit scale * volatility = area damage when a unit of scale 2 or greater dies.
