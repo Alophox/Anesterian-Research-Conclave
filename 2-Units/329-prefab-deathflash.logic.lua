@@ -53,6 +53,7 @@ function prefab.part.deathflash(scaleConst, position, time)
 				active = false,
 				oneuse = false,
 				rangeInUnits = scaleConst,
+				exemptFromRangeSanityChecks = true,
 				forceRaycastDirectlyToTarget = true,
 
 				damageData = {
