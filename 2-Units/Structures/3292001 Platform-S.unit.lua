@@ -121,7 +121,7 @@ return {
 			scale 	= { .1/scaleConst, .1/scaleConst, .1/scaleConst },
 
 			weapon    = {
-				weaponID = 3295601, --int: The weaponData id to be used for this weapon.
+				weaponID = 3294601, --int: The weaponData id to be used for this weapon.
 				turnSpeed = 0, 	--float: Degrees per second.
 				turnMode = "Linear", --string enum: Linear / Acceleration
 				turnInstant = false, --bool: Ignore turn speed, snap to target. (Beam Spire, point defence)
@@ -140,7 +140,7 @@ return {
 			scale 	= { .1/scaleConst, .1/scaleConst, .1/scaleConst },
 
 			weapon    = {
-				weaponID = 3295601, --int: The weaponData id to be used for this weapon.
+				weaponID = 3294602, --int: The weaponData id to be used for this weapon.
 				turnSpeed = 0, 	--float: Degrees per second.
 				turnMode = "Linear", --string enum: Linear / Acceleration
 				turnInstant = false, --bool: Ignore turn speed, snap to target. (Beam Spire, point defence)
@@ -159,7 +159,7 @@ return {
 			scale 	= { .1/scaleConst, .1/scaleConst, .1/scaleConst },
 
 			weapon    = {
-				weaponID = 3295601, --int: The weaponData id to be used for this weapon.
+				weaponID = 3294604, --int: The weaponData id to be used for this weapon.
 				turnSpeed = 0, 	--float: Degrees per second.
 				turnMode = "Linear", --string enum: Linear / Acceleration
 				turnInstant = false, --bool: Ignore turn speed, snap to target. (Beam Spire, point defence)
@@ -178,7 +178,7 @@ return {
 			scale 	= { .1/scaleConst, .1/scaleConst, .1/scaleConst },
 
 			weapon    = {
-				weaponID = 3295601, --int: The weaponData id to be used for this weapon.
+				weaponID = 3294605, --int: The weaponData id to be used for this weapon.
 				turnSpeed = 0, 	--float: Degrees per second.
 				turnMode = "Linear", --string enum: Linear / Acceleration
 				turnInstant = false, --bool: Ignore turn speed, snap to target. (Beam Spire, point defence)

@@ -331,8 +331,8 @@ weaponStats.hangar = {
 	wander = {
 		radiusMin = 1,
 		radiusMax = 3,
-		intervalMin = 3,
-		intervalMax = 5,
+		intervalMin = 7,
+		intervalMax = 10,
 		arrivalDistance = .1,
 		verticalFraction = .4,
 	}
