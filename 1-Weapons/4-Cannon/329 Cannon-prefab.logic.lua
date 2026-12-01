@@ -5,7 +5,7 @@ function prefab.weapon.cannon_effect(diameter)
 	return {
 		name		 = "MuzzleFlash",
 		mesh       = "329-Turrets-1/Muzzle-Flash",
-		materials  = { "329_MT_arc_weapon_teamGlow" },
+		materials  = { "329_MT_arc_weapon_bright_teamGlow" },
 		position   = { 0, 0, 0 },
 		rotation   = { 0, 0, 0 },
 		scale 	 = { 1, 1, 1 },

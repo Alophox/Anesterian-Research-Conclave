@@ -105,7 +105,7 @@ return {
 		laserDescription = { 		--"laser" description, but is actually a maleable visual effect.
 						duration = .2,			--seconds
 						opacity = .3,			--float, 0-1
-						diameter = .4,			--relative to turret scale
+						diameter = .5-.01,			--relative to turret scale
 						offset = 0,			--relative to the barrel it gets fired from's facing.
 						rotateZ = false,		--Rotate the effect once randomly on the z axis when used.
 						rotateZUpdate = false,	--Continuously rotate the effect on the z axis when used.

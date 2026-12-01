@@ -5,14 +5,14 @@ function prefab.weapon.laser_effect(mesh)
 	if(mesh==nil) then mesh = "S" end
 	local meshes = {
 		["S"] = "329-Turrets-1/Turret-1-Laser-Effect",
-		["M"] = "329-Turrets-1/Turret-3-Laser-Effect",
-		["L"] = "329-Turrets-1/Turret-5-Laser-Effect",
-		["X"] = "329-Turrets-1/Turret-7-Laser-Effect",
+		["M"] = "329-Turrets-1/Turret-3-Laser-Effect-Mono",
+		["L"] = "329-Turrets-1/Turret-5-Laser-Effect-Mono",
+		["X"] = "329-Turrets-1/Turret-5-Laser-Effect-Mono",
 	}
 	return {
 		name		 = "Turret Laser",
 		mesh       = meshes[mesh],
-		materials  = { "329_MT_arc_weapon_teamGlow" },
+		materials  = { "329_MT_arc_weapon_teamGlow", "329_MT_arc_weapon_teamGlow" },
 		position   = { 0, 0, 0 },
 		rotation   = { 0, 0, 0 },
 		scale 	 = {.1,.1,.1},
@@ -136,7 +136,7 @@ function prefab.weapon.laser.S(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 					},
 					{
 						name      = "Turret Muzzle",
-						position  = { 0, 0, .6 },
+						position  = { 0, 0, .6+.01 },
 						rotation  = { 0, 0, 0 },
 						scale 	= { 1, 1, 1 },
 						barrel    = true, --Assigns this part as a barrel to the parent's weapon. Barrels are where lasers, units, and weaponVisuals are placed or fired from.
@@ -210,11 +210,11 @@ function prefab.weapon.laser.M(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 						rotation  = { 0, 0, 0 },
 						scale 	= { 1, 1, 1 },
 					},
-					{	name = "Turret Muzzle",	position = { -.09, 0, 1.35 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
+					-- {	name = "Turret Muzzle",	position = { -.09, 0, 1.35 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
 					-- {	name = "Turret Muzzle",	position = { -.15/2, 0, 1.35 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
-					-- {	name = "Turret Muzzle",	position = { 0, 0, 1.35 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
+					{	name = "Turret Muzzle",	position = { 0, 0, 1.35+.01 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
 					-- {	name = "Turret Muzzle",	position = { .15/2, 0, 1.35 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
-					{	name = "Turret Muzzle",	position = { .09, 0, 1.35 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
+					-- {	name = "Turret Muzzle",	position = { .09, 0, 1.35 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
 					-- {
 					-- 	name      = "Turret Barrel",
 					-- 	mesh      = "329-Turrets-3/Turret-3-Laser",
@@ -235,7 +235,7 @@ function prefab.weapon.laser.M(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 					-- },
 					-- {	name = "Turret Muzzle",	position = { -.15, 0, 1.35 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 
-					prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_effect("M"),
 					prefab.weapon.laser_effect("M"),
 					-- prefab.weapon.laser_effect("M"),
 					-- prefab.weapon.laser_effect(),
@@ -319,15 +319,15 @@ function prefab.weapon.laser.L(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 						rotation  = { 0, 0, 0 },
 						scale 	= { 1, 1, 1 },
 					},
-					{	name = "Turret Muzzle",	position = { -.27, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					-- {	name = "Turret Muzzle",	position = { -.27, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 					-- {	name = "Turret Muzzle",	position = { -.375/4*3, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 					-- {	name = "Turret Muzzle",	position = { -.375/2, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 					-- {	name = "Turret Muzzle",	position = { -.375/4, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{	name = "Turret Muzzle",	position = { 0, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{	name = "Turret Muzzle",	position = { 0, 0, 1.7125+.01 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 					-- {	name = "Turret Muzzle",	position = { .375/4, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 					-- {	name = "Turret Muzzle",	position = { .375/2, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 					-- {	name = "Turret Muzzle",	position = { .375/4*3, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{	name = "Turret Muzzle",	position = { .27, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					-- {	name = "Turret Muzzle",	position = { .27, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 
 					-- {
 					-- 	name      = "Turret Barrel Right",
@@ -340,8 +340,8 @@ function prefab.weapon.laser.L(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 					-- {	name = "Turret Muzzle",	position = { .375, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 					
 					prefab.weapon.laser_effect("L"),
-					prefab.weapon.laser_effect("L"),
-					prefab.weapon.laser_effect("L"),
+					-- prefab.weapon.laser_effect("L"),
+					-- prefab.weapon.laser_effect("L"),
 					-- prefab.weapon.laser_effect("M"),
 					-- prefab.weapon.laser_effect("M"),
 					-- prefab.weapon.laser_effect("M"),
@@ -417,10 +417,11 @@ function prefab.weapon.laser.X(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 						rotation  = { 0, 0, 0 },
 						scale 	= { 1, 1, 1 },
 					},
-					{	name = "Turret Muzzle",	position = { -.6, 0, 2.2125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
-					{	name = "Turret Muzzle",	position = { -.2, 0, 2.2125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
-					{	name = "Turret Muzzle",	position = { .2, 0, 2.2125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
-					{	name = "Turret Muzzle",	position = { .6, 0, 2.2125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					-- {	name = "Turret Muzzle",	position = { -.6, 0, 2.2125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
+					-- {	name = "Turret Muzzle",	position = { -.2, 0, 2.2125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
+					{	name = "Turret Muzzle",	position = { 0, 0, 2.2125+.01 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
+					-- {	name = "Turret Muzzle",	position = { .2, 0, 2.2125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},		
+					-- {	name = "Turret Muzzle",	position = { .6, 0, 2.2125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 
 					-- {
 					-- 	name      = "Turret Barrel Left",
@@ -462,9 +463,9 @@ function prefab.weapon.laser.X(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 					
 					
 					prefab.weapon.laser_effect("X"),
-					prefab.weapon.laser_effect("X"),
-					prefab.weapon.laser_effect("X"),
-					prefab.weapon.laser_effect("X"),
+					-- prefab.weapon.laser_effect("X"),
+					-- prefab.weapon.laser_effect("X"),
+					-- prefab.weapon.laser_effect("X"),
 				},
 			},
 		}

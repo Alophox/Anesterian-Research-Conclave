@@ -25,7 +25,7 @@ return {
 
     -- Properties
     properties = {
-        _Base_Opacity = 0.3,
+        _Base_Opacity = 0.1,
         _EmissionColor = { 0.4, 1, 1, 1 },
         _QueueControl = 0,
         _QueueOffset = 1,

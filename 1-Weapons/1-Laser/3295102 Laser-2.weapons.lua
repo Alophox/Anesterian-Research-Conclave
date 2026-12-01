@@ -92,7 +92,7 @@ return {
 		SFXIntensity = weaponStats.SFXIntensity[weaponConst.size],      --float, controls how far the sound reaches, and how important it is.
 
 		--Visuals
-		sizeInUnits = .15,         --Controls laser width, 
+		sizeInUnits = .3,         --Controls laser width, 
 		lifetime = .3,            --Controls how long the laser lasts,
 		impactSize = 1,          --For LASERS, TESLA, controls the size of the impact effect.
 		impactDuration = 0.2,    --Seconds, controls how long the impact effect lasts.
@@ -105,7 +105,7 @@ return {
 		laserDescription = { 		--"laser" description, but is actually a maleable visual effect.
 						duration = .2,			--seconds
 						opacity = .3,			--float, 0-1
-						diameter = .2,			--relative to turret scale
+						diameter = .3-.01,			--relative to turret scale
 						offset = 0,			--relative to the barrel it gets fired from's facing.
 						rotateZ = false,		--Rotate the effect once randomly on the z axis when used.
 						rotateZUpdate = false,	--Continuously rotate the effect on the z axis when used.
