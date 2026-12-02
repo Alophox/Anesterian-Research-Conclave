@@ -150,10 +150,6 @@ function prefab.part.module.emplacement.hangar.S(scaleConst, angleCount, type, i
 	local newPos2 = functions.rotateRecursive({x=-1.25*.1/scaleConst,z=0*.1/scaleConst},{x=0,z=0},angleCount)
 	local newPos3 = functions.rotateRecursive({x=0,z=-1.25*.1/scaleConst},{x=0,z=0},angleCount)
 	local newPos4 = functions.rotateRecursive({x=1.25*.1/scaleConst,z=0*.1/scaleConst},{x=0,z=0},angleCount)
-	local newPos5 = functions.rotateRecursive(newPos1,{x=0,z=0},2)
-	local newPos6 = functions.rotateRecursive(newPos2,{x=0,z=0},2)
-	local newPos7 = functions.rotateRecursive(newPos3,{x=0,z=0},2)
-	local newPos8 = functions.rotateRecursive(newPos4,{x=0,z=0},2)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
@@ -279,6 +275,50 @@ function prefab.part.module.emplacement.missile.M(scaleConst, angleCount, type, 
 	end
 	return prefab_part
 end
+function prefab.weapon_info.module.emplacement.hangar.M(count, type)
+	local weapon_info = {
+		prefab.weapon_info.hangar.quartz[type](2*count),
+	}
+	return weapon_info
+end
+function prefab.part.module.emplacement.hangar.M(scaleConst, angleCount, type, isGhost, ghostIndex)
+	local newPos1 = functions.rotateRecursive({x=1.45*.1/scaleConst,z=6.5*.1/scaleConst},{x=0,z=0},angleCount)
+	local newPos2 = functions.rotateRecursive({x=-1.45*.1/scaleConst,z=6.5*.1/scaleConst},{x=0,z=0},angleCount)
+	if(ghostIndex==nil) then ghostIndex=0 end
+	if(ghostMat==nil) then ghostMat="build" end
+	if(ghostIndex < 0) then return {}; end
+	-- keeps weapons facing forwards
+    local angleCountMod = 0
+	if(angleCount % 16 > 4 and angleCount % 16 < 12 ) then angleCountMod = 8 end
+
+	local prefab_part = {
+		name = "Medium Emplacement Cluster",
+		-- mesh = "3-Topaz/Topaz-Stern-P",
+		-- materials = {"329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_engine", "329_MT_arc_teamColour", },
+		position = {0,0,0},
+		rotation = {0,0,0},
+		scale = {1,1,1},
+		parts={
+			prefab.weapon.hangar.quartz.hls[type](
+				{newPos1.x, .25*.1/scaleConst,newPos1.z},
+				{ 0, -22.5*(angleCount+angleCountMod), 0 },
+				{ .1/scaleConst, .1/scaleConst, .1/scaleConst },
+				isGhost, ghostIndex, ghostMat
+			),
+			prefab.weapon.hangar.quartz.hls[type](
+				{newPos2.x, .25*.1/scaleConst,newPos2.z},
+				{ 0, -22.5*(angleCount+angleCountMod), 0 },
+				{ .1/scaleConst, .1/scaleConst, .1/scaleConst },
+				isGhost, ghostIndex, ghostMat
+			),
+
+		}
+	}
+	if isGhost then
+		prefab_part.materials= {"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,}
+	end
+	return prefab_part
+end
 
 function prefab.weapon_info.module.emplacement.L(count, type)
 	local weapon_info = {
@@ -342,6 +382,52 @@ function prefab.part.module.emplacement.missile.L(scaleConst, angleCount, type, 
 			prefab.weapon.missile[type].L(
 				{newPos2.x, 0,newPos2.z},
 				{ -90, -22.5*angleCount, 0 },
+				{ .1/scaleConst, .1/scaleConst, .1/scaleConst },
+				isGhost, ghostIndex, ghostMat
+			),
+
+		}
+	}
+	if isGhost then
+		prefab_part.materials= {"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,}
+	end
+	return prefab_part
+end
+function prefab.weapon_info.module.emplacement.hangar.L(count, type)
+	local weapon_info = {
+		prefab.weapon_info.hangar.quartz[type](2*count),
+	}
+	return weapon_info
+end
+function prefab.part.module.emplacement.hangar.L(scaleConst, angleCount, type, isGhost, ghostIndex)
+	local newPos1 = functions.rotateRecursive({x=-1.23438*.1/scaleConst,z=10*.1/scaleConst},{x=0,z=0},angleCount)
+	local newPos2 = functions.rotateRecursive({x=1.23438*.1/scaleConst,z=10*.1/scaleConst},{x=0,z=0},angleCount)
+	if(ghostIndex==nil) then ghostIndex=0 end
+	if(ghostMat==nil) then ghostMat="build" end
+	if(ghostIndex < 0) then return {}; end
+
+	-- keeps weapons facing forwards
+    local angleCountMod = 0
+	if(angleCount % 16 > 4 and angleCount % 16 < 12 ) then angleCountMod = 8 end
+
+
+	local prefab_part = {
+		name = "Large Emplacement Cluster",
+		-- mesh = "3-Topaz/Topaz-Stern-P",
+		-- materials = {"329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_engine", "329_MT_arc_teamColour", },
+		position = {0,0,0},
+		rotation = {0,0,0},
+		scale = {1,1,1},
+		parts={
+			prefab.weapon.hangar.quartz.hls[type](
+				{newPos1.x, 0,newPos1.z},
+				{ 0, -22.5*(angleCount+angleCountMod), 0 },
+				{ .1/scaleConst, .1/scaleConst, .1/scaleConst },
+				isGhost, ghostIndex, ghostMat
+			),
+			prefab.weapon.hangar.quartz.hls[type](
+				{newPos2.x, 0,newPos2.z},
+				{ 0, -22.5*(angleCount+angleCountMod), 0 },
 				{ .1/scaleConst, .1/scaleConst, .1/scaleConst },
 				isGhost, ghostIndex, ghostMat
 			),
