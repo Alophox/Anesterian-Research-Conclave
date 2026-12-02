@@ -44,7 +44,7 @@ function prefab.ship.quartz.thruster(scaleConst, isGhost, ghostIndex, ghostMat)
 					particleType = "RIBBON",        -- enum EMITTERTYPE -- PARTICLE, RIBBON, PULSE
 					distancePerParticle = .2,       -- decimal
 					minSecondsPerParticle = 0,     -- decimal
-					ejectionVelocity = 2,             -- decimal
+					ejectionVelocity = -1,             -- decimal
 					ejectionVelocityAwayFromEmitter = false, -- bool
 					randomRadius = 0,                 -- decimal
 					randomScaleMinFraction = 1,       -- decimal
