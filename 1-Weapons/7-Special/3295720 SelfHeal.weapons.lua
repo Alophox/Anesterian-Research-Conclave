@@ -9,20 +9,20 @@ return {
 
 	weapon = {
 		-- Firing behaviour
-		weaponType = "LASER",
+		weaponType = "PUREHIT",
 		alwaysfire = false,
 		magdump = false,
 		necrofire = false,
 		active = true,
 		oneuse = false,
 		exemptFromRangeSanityChecks = true,
-		rangeInUnits = 30,
+		rangeInUnits = 100,
 		maximumAngleToTargetDegrees = 0,
 		unitsPerSecond = 0,
 		velocityStd = 0,
 		spreadDegrees = 0,
 		spreadType = "BELLCURVE",
-		forceRaycastDirectlyToTarget = false,
+		forceRaycastDirectlyToTarget = true,
 		lockTime = 0,
 		simultaniousObjectLimit = 0,
 		DontReloadWhileActiveObjects = false,
@@ -113,6 +113,7 @@ return {
 			targetOnlySpecialType = 3291005,
 			secondsPerScan = .1,
 			maximumDistance = .5,
+			scoreForDistance = 1,
 		},
 		tracking = {
 			positionPredictionType = "NONE",

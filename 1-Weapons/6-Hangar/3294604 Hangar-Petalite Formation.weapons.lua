@@ -162,7 +162,7 @@ return {
           returnReleaseRadius = weaponStats.hangar.baseRange-5,
           allowAnchorTeamChange = false,
           changeTeamOnAnchorTeamChange = false,
-          maximumTargetDistanceFromAnchor = weaponStats.hangar.baseRange,
+          maximumTargetDistanceFromAnchor = weaponStats.hangar.baseRange+10,
           maximumTargetDistanceFromUnit = 0,
           scoreForAnchorDistance = 0,
           scoreForUnitDistance = 0,

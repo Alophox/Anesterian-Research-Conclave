@@ -476,6 +476,9 @@ function prefab.weapon.special.healSelfIfChildLives(regen, childTargetType)
 					down = 90  --float:
 				},
 			},
+			parts= {
+				-- prefab.weapon.laser_effect("S"),
+			}
 		}
 	}
 	return prefab_part

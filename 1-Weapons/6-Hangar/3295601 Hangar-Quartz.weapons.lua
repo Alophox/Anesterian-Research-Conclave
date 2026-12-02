@@ -39,7 +39,7 @@ return {
           oneuse = false,               -- destroy root unit when out of ammo, (for bullets, missiles, etc) (fires entire magazine then destroys the unit it's on)
           rangeInUnits = weaponStats.hangar.baseRange,            -- Target must be within range, for gun to fire.
           maximumAngleToTargetDegrees = 0,   -- Degrees, target must be within angle for gun to fire.
-          unitsPerSecond = weaponStats.hangar.velocity*2,           -- projectile velocity for LAUNCHER in 100m/s
+          unitsPerSecond = 0, -- weaponStats.hangar.velocity*2,           -- projectile velocity for LAUNCHER in 100m/s
           spreadDegrees = 0,          -- Degrees, spread for LAUNCHER (machine guns, etc)
           spreadType = "BELLCURVE",       -- Spread style. BELLCURVE (more in the center), RANDOM 
           forceRaycastDirectlyToTarget = false, -- LASERS, forces the laser to hit it's intended target even if the turret is not looking perfectly at it. (Important for PD weapons, and most laser weapons)
@@ -158,11 +158,11 @@ return {
           enabled = true,
           anchorOrigin = "IMMEDIATE_SPAWNER",
           distanceMode = "SPHERE",
-          operatingRadius = weaponStats.hangar.baseRange,
-          returnReleaseRadius = weaponStats.hangar.baseRange-5,
+          operatingRadius = weaponStats.hangar.baseRange/2,
+          returnReleaseRadius = weaponStats.hangar.baseRange/5,
           allowAnchorTeamChange = false,
           changeTeamOnAnchorTeamChange = false,
-          maximumTargetDistanceFromAnchor = weaponStats.hangar.baseRange,
+          maximumTargetDistanceFromAnchor = weaponStats.hangar.baseRange/4,
           maximumTargetDistanceFromUnit = 0,
           scoreForAnchorDistance = 0,
           scoreForUnitDistance = 0,

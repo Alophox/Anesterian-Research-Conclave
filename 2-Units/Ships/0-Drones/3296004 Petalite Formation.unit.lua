@@ -198,7 +198,7 @@ return {
 		minimumWorldYPosition = 0,         -- float: What does this unit consider the lowest it can go? Capitals and Heavies often use 3~4 to stop them sinking into bases, and keep them looking imposing.
 		alwaysFaceCombatTarget = false,     -- Important for things like Hemedalls.
 		GoToStructurePlaneForFinalWaypoint = false, -- Important for things like the Redemption Foundary MkX's waypointable Kontaalagrad. So that it actually hits the thing you point it to.
-		alwaysThrust = true,
+		-- alwaysThrust = true,
         launchDumbThrustSeconds = .05,
         dumbThrustNoTurning = true,
         missileFinForceFraction = 10,
