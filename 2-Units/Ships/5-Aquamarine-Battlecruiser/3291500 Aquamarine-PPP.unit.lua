@@ -15,6 +15,7 @@ return {
 	unitBlurbExcludeFromTooltip = false,                           -- bool: The blurb is automatically added to tooltips, but if you don't want that (looks weird and redundant for most structures) set this.
 	hotkey                      = "2",                             -- Unity KeyCode: For buildbar. The hotkey for this unit.
 	generatePicture = true;
+	PictureAngleDegrees = 305;
 	-- picture                     = "329-aquamarine-ppp.png",             -- string filename: The name of the image file in this folder to be used for this unit.
 
 	controllable 	= false;	-- bool: Can this unit be given move orders with right click?
@@ -110,7 +111,7 @@ return {
 		prefab.ship.aquamarine.stern.P(scaleConst,true, 0, "aegis_teamColour"),
 		prefab.ship.aquamarine.core.P(scaleConst,true, 0, "aegis_teamColour"),
 		prefab.ship.aquamarine.bow.P(scaleConst,true, 0, "aegis_teamColour"),
-		prefab.part.deathflash_shell(scaleConst, {.362,.234,1}, 5),
+		prefab.part.deathflash_shell(scaleConst, {.362,.234,1}, 4),
 	},
 
 	-- Defines what the yard production ghost of this unit looks like. AKA, when a yard is building a unit, this is what it displays. Useful for construction effects like drones (Vaalkorei).

@@ -47,6 +47,7 @@ return {
     unitBlurbExcludeFromTooltip = false,       -- bool
     hotkey                      = "",          -- string: single character
     generatePicture = true;
+	PictureAngleDegrees = 305;
 	-- picture                     = "",          -- string: filename (png/jpg in this folder)
 
     -- Databank entry
