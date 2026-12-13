@@ -1,7 +1,7 @@
 shipConst = {
 	class="MH",
-	standoff = weaponStats.fireRangeMult * weaponStats.rangeMult["S"] * weaponStats.hangar.baseRange,
-	retreat = weaponStats.fireRangeMult * weaponStats.rangeMult["S"] * weaponStats.hangar.baseRange-2,
+	standoff = weaponStats.fireRangeMult * weaponStats.rangeMult["S"] * weaponStats.hangar.baseRange-15,
+	retreat = weaponStats.fireRangeMult * weaponStats.rangeMult["S"] * weaponStats.hangar.baseRange-17,
 }
 scaleConst = 1.8;
 return {

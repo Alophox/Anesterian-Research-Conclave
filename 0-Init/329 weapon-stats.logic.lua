@@ -313,7 +313,7 @@ weaponStats.cuttingLaser = {
 }
 
 --1 hangar, for vaalk, is approximately one L turret worth of points, and comes with a capacity of 6 units every 30s
---hangars have two hangars per 'slot'(aka one per M turret), so capacity is half, and respawn doubled
+--hangars have two hangars per 'slot'(aka one per M turret), so capacity is half
 weaponStats.hangar = {
 	name		= "Hangar",
 	baseRange	= 35,

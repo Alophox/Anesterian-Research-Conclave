@@ -1,6 +1,6 @@
 shipConst = {
 	class="C",
-	standoff=weaponStats.fireRangeMult * weaponStats.rangeMult["M"] * weaponStats.hangar.baseRange-1,
+	standoff=weaponStats.fireRangeMult * weaponStats.rangeMult["S"] * weaponStats.hangar.baseRange-1,
 	retreat=weaponStats.fireRangeMult * weaponStats.rangeMult["L"] * weaponStats.missile.baseRange,
 }
 scaleConst = 4.95; --0.020202
