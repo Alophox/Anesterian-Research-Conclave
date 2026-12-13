@@ -471,3 +471,38 @@ function prefab.weapon.missile.hls.T(pos, rot, sca, isGhost, ghostIndex, ghostMa
 	end
 	return prefab_part
 end
+
+function prefab.weapon.missile.trail(pos, rot, sca, color)
+	return {
+			name     = "Missile trail",
+			position = pos,
+			rotation = rot,
+			scale 	= sca,
+
+			motionEmitter = {
+				particleType = "RIBBON",        -- enum EMITTERTYPE -- PARTICLE, RIBBON, PULSE
+				ribbonRenderingEffect = "SMOKE",
+
+				ribbonNoiseSpeed = -1,
+				edgeGradientSmoothness = .5,
+				startTaperLengthSeconds = .5,
+				startTaperWidthFraction = .5,
+
+				distancePerParticle = .2,       -- decimal
+				minSecondsPerParticle = 0,     -- decimal
+				ejectionVelocity = -1,             -- decimal
+				ejectionVelocityAwayFromEmitter = false, -- bool
+				randomRadius = 0,                 -- decimal
+				randomScaleMinFraction = 1,       -- decimal
+				startDisabled = false,            -- bool
+				stateToggleTrigger = "None",      -- enum EMITTERSTATETRIGGER
+				colourStart = color,            -- decimals
+				colourEnd   = {1, .5, 1},            -- decimals
+				opacity     = .2,                  -- decimal
+				-- scaleStart  = sca/2,                  -- decimal
+				scaleEnd    = sca*1.5,                  -- decimal
+				lifetime    = 1,                  -- decimal
+			},
+			
+		}
+end

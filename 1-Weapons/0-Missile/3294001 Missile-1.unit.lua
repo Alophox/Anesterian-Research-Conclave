@@ -137,33 +137,38 @@ return {
 		-- 		},
 		-- 	},
 		-- },
+		prefab.weapon.missile.trail(
+			{ 0, 0, 0 },
+			{ 0, 0, 0 },
+			scaleConst,
+			{0.890, 0.694, 0.036}
+		),
+		-- {
+		-- 	name     = "Trail Example",
+		-- 	-- position = { 0, 0, -0.12*.1/.044921 },
+		-- 	position = { 0, 0, 0 },
+		-- 	rotation = { 0, 0, 0 },
+		-- 	scale 	= { 1, 1, 1 },
 
-		{
-			name     = "Trail Example",
-			-- position = { 0, 0, -0.12*.1/.044921 },
-			position = { 0, 0, 0 },
-			rotation = { 0, 0, 0 },
-			scale 	= { 1, 1, 1 },
-
-			motionEmitter = {
-				particleType = "RIBBON",        -- enum EMITTERTYPE -- PARTICLE, RIBBON, PULSE
-				distancePerParticle = .2,       -- decimal
-				minSecondsPerParticle = 0,     -- decimal
-				ejectionVelocity = -1,             -- decimal
-				ejectionVelocityAwayFromEmitter = false, -- bool
-				randomRadius = 0,                 -- decimal
-				randomScaleMinFraction = 1,       -- decimal
-				startDisabled = false,            -- bool
-				stateToggleTrigger = "None",      -- enum EMITTERSTATETRIGGER
-				colourStart = {0.890, 0.694, 0.036},            -- decimals
-				colourEnd   = {1, .5, 1},            -- decimals
-				opacity     = .2,                  -- decimal
-				scaleStart  = scaleConst/2,                  -- decimal
-				scaleEnd    = scaleConst,                  -- decimal
-				lifetime    = 1,                  -- decimal
-			},
+		-- 	motionEmitter = {
+		-- 		particleType = "RIBBON",        -- enum EMITTERTYPE -- PARTICLE, RIBBON, PULSE
+		-- 		distancePerParticle = .2,       -- decimal
+		-- 		minSecondsPerParticle = 0,     -- decimal
+		-- 		ejectionVelocity = -1,             -- decimal
+		-- 		ejectionVelocityAwayFromEmitter = false, -- bool
+		-- 		randomRadius = 0,                 -- decimal
+		-- 		randomScaleMinFraction = 1,       -- decimal
+		-- 		startDisabled = false,            -- bool
+		-- 		stateToggleTrigger = "None",      -- enum EMITTERSTATETRIGGER
+		-- 		colourStart = {0.890, 0.694, 0.036},            -- decimals
+		-- 		colourEnd   = {1, .5, 1},            -- decimals
+		-- 		opacity     = .2,                  -- decimal
+		-- 		scaleStart  = scaleConst/2,                  -- decimal
+		-- 		scaleEnd    = scaleConst,                  -- decimal
+		-- 		lifetime    = 1,                  -- decimal
+		-- 	},
 			
-		},
+		-- },
 	},
 
 	-- Defines what the yard production ghost of this unit looks like. AKA, when a yard is building a unit, this is what it displays. Useful for construction effects like drones (Vaalkorei).
