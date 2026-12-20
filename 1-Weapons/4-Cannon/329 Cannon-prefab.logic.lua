@@ -42,7 +42,7 @@ function prefab.weapon.cannon.D(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Small Turret Base",
 		position  = pos,    	-- float3: XYZ Relative local position of this object. Copy positions from Blender to help you out. NOTICE: Blender uses +Z as up, but this is converted to +Y (is up) when used in game.
 		rotation  = rot,        			-- float3: XYZ Eular Angles, will apply rotation ZXY. Relative local rotation of this object.
@@ -92,7 +92,7 @@ function prefab.weapon.cannon.S(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Small Turret Base",
 		mesh      = "329-Turrets-1/Turret-1-Base",
 		materials = { "329_MT_arc_hull",  "329_MT_arc_teamColour", "329_MT_arc_teamGlow", "329_MT_arc_hull_dark" },
@@ -169,7 +169,7 @@ function prefab.weapon.cannon.M(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Medium Cannon Base",
 		mesh      = "329-Turrets-3/Turret-3-Base",
 		materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow", "329_MT_arc_hull_dark", "329_MT_arc_teamColour", },
@@ -248,7 +248,7 @@ function prefab.weapon.cannon.L(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Large Cannon Base",
 		mesh      = "329-Turrets-5/Turret-5-Base",
 		materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
@@ -337,7 +337,7 @@ function prefab.weapon.cannon.X(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Extra Large Cannon Base",
 		mesh      = "329-Turrets-7/Turret-7-Base",
 		materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
@@ -440,7 +440,7 @@ function prefab.weapon.cannon.XS(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Large Cannon Base",
 		-- mesh      = "329-Turrets-5/Turret-5-Base",
 		-- materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
@@ -495,7 +495,7 @@ function prefab.weapon.cannon.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Large Cannon Base",
 		-- mesh      = "329-Turrets-5/Turret-5-Base",
 		-- materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
