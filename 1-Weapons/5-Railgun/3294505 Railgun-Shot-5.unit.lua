@@ -7,7 +7,7 @@ return {
 
 	-- 🟦 DEFINITIONS
 	unitName                    = "329-railgun-shot",                 -- string: Internal name for debugging and errors.
-	unitDisplayName             = "Extra Large Plasma Railgun Shot",                         -- string: Actual display name of the unit in the Databank, HUD, etc.
+	unitDisplayName             = "Titanic Plasma Railgun Shot",                         -- string: Actual display name of the unit in the Databank, HUD, etc.
 	unitTooltip                 = "", 						   -- string: Shown when moused over in the HUD.
 	unitBlurb                   = "Donuts of Doom.", -- string: Shown just below the unit name in tooltips and databank.
 	unitBlurbExcludeFromTooltip = false,                           -- bool: The blurb is automatically added to tooltips, but if you don't want that (looks weird and redundant for most structures) set this.

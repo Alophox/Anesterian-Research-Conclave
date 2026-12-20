@@ -473,9 +473,9 @@ function prefab.weapon.railgun.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat) 
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
 	local prefab_part =  {
-		name	= "Large Turret Base",
-		-- mesh      = "329-Turrets-5/Turret-5-Base",
-		-- materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
+		name	= "Titanic Railgun Spinal Base",
+		mesh      = "329-Turrets-9/Turret-9-Base-Spinal",
+		materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
 		position  = pos,
 		rotation  = rot,
 		scale 	= sca,
@@ -507,14 +507,52 @@ function prefab.weapon.railgun.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat) 
 					},
 				},
 
-				parts = {	
+				parts = {
 					{
-						name      = "Turret Muzzle",
-						position  = { 0, 0, .5875 },
+						name      = "Turret Barrel Center",
+						mesh      = "329-Turrets-9/Turret-9-Railgun",
+						materials = { "329_MT_arc_hull", "329_MT_arc_hull_dark", "329_MT_arc_teamGlow" },
+						position  = { 0, 0, -.5 },
 						rotation  = { 0, 0, 0 },
 						scale 	= { 1, 1, 1 },
-						barrel    = true,
 					},
+					{	name = "Turret Muzzle",	position = { 0, 0, -.5 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{
+						name      = "Turret Barrel Top Left",
+						mesh      = "329-Turrets-9/Turret-9-Railgun",
+						materials = { "329_MT_arc_hull", "329_MT_arc_hull_dark", "329_MT_arc_teamGlow" },
+						position  = { -0.475*2+.3-.011, 0.475*2-.3+.011, -.7 },
+						rotation  = { 0, 0, 45 },
+						scale 	= { 1, 1, 1 },
+					},
+					{	name = "Turret Muzzle",	position = { -0.475*2+.3-.011, 0.475*2-.3+.011, -.7 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{
+						name      = "Turret Barrel Top Right",
+						mesh      = "329-Turrets-9/Turret-9-Railgun",
+						materials = { "329_MT_arc_hull", "329_MT_arc_hull_dark", "329_MT_arc_teamGlow" },
+						position  = { 0.475*2-.3+.011, 0.475*2-.3+.011, -.7 },
+						rotation  = { 0, 0, -45 },
+						scale 	= { 1, 1, 1 },
+					},
+					{	name = "Turret Muzzle",	position = { 0.475*2-.3+.011, 0.475*2-.3+.011, -.7 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{
+						name      = "Turret Barrel Bottom Left",
+						mesh      = "329-Turrets-9/Turret-9-Railgun",
+						materials = { "329_MT_arc_hull", "329_MT_arc_hull_dark", "329_MT_arc_teamGlow" },
+						position  = { -0.475*2+.3-.011, -0.475*2+.3-.011, -.7 },
+						rotation  = { 0, 0, 135 },
+						scale 	= { 1, 1, 1 },
+					},
+					{	name = "Turret Muzzle",	position = { -0.475*2+.3-.011, -0.475*2+.3-.011, -.7 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{
+						name      = "Turret Barrel Bottom Right",
+						mesh      = "329-Turrets-9/Turret-9-Railgun",
+						materials = { "329_MT_arc_hull", "329_MT_arc_hull_dark", "329_MT_arc_teamGlow" },
+						position  = { 0.475*2-.3+.011, -0.475*2+.3-.011, -.7 },
+						rotation  = { 0, 0, 225 },
+						scale 	= { 1, 1, 1 },
+					},
+					{	name = "Turret Muzzle",	position = { 0.475*2-.3+.011, -0.475*2+.3-.011, -.7 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 				},
 			},
 		}
