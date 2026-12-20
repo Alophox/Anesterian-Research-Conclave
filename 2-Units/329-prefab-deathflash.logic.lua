@@ -13,7 +13,7 @@ function prefab.part.deathflash_shell(scaleConst, dimensionMultipliers, time)
 
 		}
 	}
-	for i=1, time*5 do
+	for i=1, time*10 do
 		table.insert(prefab_part.parts,prefab.part.deathflash(scaleConst, functions.randomPointOnOvaloid(dimensionMultipliers) ,time))
 	end
 
@@ -69,8 +69,8 @@ function prefab.part.deathflash(scaleConst, position, time)
 				impactDuration = deathflashSize,
 				disableImpactEffect = false,
 				disableImpactFlash = false,
-				impactColour = { .5, .1, .5, .1 },
-				impactFresnelStrength = .1,
+				-- impactColour = { .5, .1, .5, .1 },
+				-- impactFresnelStrength = .1,
 				disableImpactSizeVariance = false,
 				snapUnitDeathExplosionToImpactPosition = false,
 				impactEffectType = "EXPLOSION",
@@ -96,7 +96,7 @@ function prefab.part.deathflash(scaleConst, position, time)
 
 				-- Cycle and magazine
 				reloadAmount = 0,
-				secondsPerCycle = 1+math.random() * (time/2),
+				secondsPerCycle = .5+math.random() * (time/3),
 				secondsPerCycleCurrent = math.random()*time,
 				shotsPerCycle = 1,
 				shotsPerCycleCurrent = 0,
@@ -107,6 +107,53 @@ function prefab.part.deathflash(scaleConst, position, time)
 				secondsPerShotCurrent = 0,
 			},
 		},
+		parts= {
+			{
+				name = "impact",
+				position = { 0, 0, 0 },
+				rotation = { 0, 0, 0 },
+				scale = { 1, 1, 1 },
+				laserTrail = {
+					type = "PARTICLE",
+					distancePerParticle = 0.05,
+					instability = { 0, 0 },
+					ejectionVelocity = -0.1,
+					ejectionVelocityAwayFromEmitter = false,
+					ejectionVelocitySpreadDegrees = 360,
+					inheritEmitterVelocity = true,
+					randomRadius = 0.015,
+					randomOffsetForwardBack = 0.03,
+					randomScaleMinFraction = 0.1,
+					spawnAsIndependent = true,
+					enableMultiTrails = true,
+					spawnFromImpact = true,
+					ignoreBarrelPositionRotation = false,
+					spawnEveryXShots = 0,
+					noRescaleLength = 0.15,
+					widthCollapseDelay = 0.3,
+					ribbonRenderingEffect = "SMOKE",
+					colourStart = { 1, .5, .1 },
+					colourEnd = { 1, 1, 1 },
+					opacity = 0.1,
+					edgeGradientSmoothness = 5,
+					graininess = 0.07,
+					scaleStart = 0.01*scaleConst,
+					scaleEnd = .2*scaleConst,
+					lifetime = 3*scaleConst,
+					startTaperLengthSeconds = 0,
+					startTaperWidthFraction = 0,
+					startFadeInSeconds = 2,
+					fadeCurveType = "HoldThenFade",
+					fadeCurve = 2,
+					grainSizeMult = 0.08,
+					grainIntensity = 25,
+					ribbonNoiseScaleFactor = 0,
+					ribbonNoiseSpeed = 0,
+					participateInImpactBudget = true,
+					impactProminence = .1,
+				},
+			},
+		}
 	}
 	return prefab_part
 
