@@ -79,7 +79,7 @@ return {
 			name     = "Aegis",
 			mesh    = "329-Reactor/Reactor-3_2",
 			materials = { "329_MT_arc_0_aegis_teamColour", "329_MT_arc_0_aegis_teamColour", "329_MT_arc_0_aegis_teamColour", "329_MT_arc_0_aegis_teamColour" },
-			pos       = { 0, 0, 0 },        --Relative local position of this object.
+			position  = { 0, 0, 0 },        --Relative local position of this object.
 			rotation  = { 0, 0, 0 },        	--Eular Angles XYZ, will apply rotation ZXY. Relative local rotation of this object.
 			scale 	= { 1, 1, 1 },			--The nonuniform scale of the part, relative to it's parent's scale.
 			aegisVisual = true,
@@ -88,7 +88,7 @@ return {
 			name     = "Build",
 			mesh    = "329-Reactor/Reactor-3_2",
 			materials = { "329_MT_arc_1_build", "329_MT_arc_1_build", "329_MT_arc_1_build", "329_MT_arc_1_build" },
-			pos       = { 0, 0, 0 },        --Relative local position of this object.
+			position  = { 0, 0, 0 },        --Relative local position of this object.
 			rotation  = { 0, 0, 0 },        	--Eular Angles XYZ, will apply rotation ZXY. Relative local rotation of this object.
 			scale 	= { 1, 1, 1 },			--The nonuniform scale of the part, relative to it's parent's scale.
 			destroyOnConstructionComplete = true,
@@ -97,7 +97,7 @@ return {
 			name     = "Build",
 			mesh    = "329-Reactor/Reactor-3_2",
 			materials = { "329_MT_arc_2_build", "329_MT_arc_2_build", "329_MT_arc_2_build", "329_MT_arc_2_build" },
-			pos       = { 0, 0, 0 },        --Relative local position of this object.
+			position  = { 0, 0, 0 },        --Relative local position of this object.
 			rotation  = { 0, 0, 0 },        	--Eular Angles XYZ, will apply rotation ZXY. Relative local rotation of this object.
 			scale 	= { 1, 1, 1 },			--The nonuniform scale of the part, relative to it's parent's scale.
 			destroyOnConstructionComplete = true,
