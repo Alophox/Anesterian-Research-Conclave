@@ -30,5 +30,5 @@ return {
 	}
 }
 end)()
-__ats_schema_manifest.schemaVersion = 12
+__ats_schema_manifest.schemaVersion = 13
 return __ats_schema_manifest
