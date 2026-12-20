@@ -142,7 +142,7 @@ function prefab.part.deathflash(scaleConst, position, time)
 					lifetime = 3*scaleConst,
 					startTaperLengthSeconds = 0,
 					startTaperWidthFraction = 0,
-					startFadeInSeconds = 2,
+					startFadeInSeconds = .05,
 					fadeCurveType = "HoldThenFade",
 					fadeCurve = 2,
 					grainSizeMult = 0.08,
