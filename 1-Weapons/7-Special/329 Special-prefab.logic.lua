@@ -450,12 +450,10 @@ end
 -- For as Long as I Shall Live
 function prefab.weapon.special.healSelfIfChildLives(regen, childTargetType)
 	local prefab_part = {
-		prefab_part = {
 		name	= "self heal",
 		position  = {0,0,0},    	-- float3: XYZ Relative local position of this object. Copy positions from Blender to help you out. NOTICE: Blender uses +Z as up, but this is converted to +Y (is up) when used in game.
 		rotation  = {0,0,0},        			-- float3: XYZ Eular Angles, will apply rotation ZXY. Relative local rotation of this object.
 		scale 	= {1,1,1},					-- float3: XYZ The nonuniform scale of the part, relative to it's parent's scale.
-		}
 	}
 	prefab_part.parts={
 		{
