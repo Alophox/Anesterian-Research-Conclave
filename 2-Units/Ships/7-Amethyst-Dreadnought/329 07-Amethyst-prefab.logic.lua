@@ -21,7 +21,7 @@ function prefab.ship.amethyst.thruster(scaleConst, isGhost, ghostIndex, ghostMat
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name     = "Thruster",
 		position = { 0, 0, -23.25 },
 		rotation = { 0, 0, 0 },
@@ -82,7 +82,7 @@ function prefab.ship.amethyst.thruster(scaleConst, isGhost, ghostIndex, ghostMat
 end
 
 function prefab.weapon_info.amethyst.stern.P()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.laser.X(2),
 	}
 	return weapon_info
@@ -91,7 +91,7 @@ function prefab.ship.amethyst.stern.P(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Stern-P",
 		mesh = "329-7-Amethyst/Amethyst-Stern-P",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -141,7 +141,7 @@ function prefab.ship.amethyst.stern.P(scaleConst, isGhost, ghostIndex, ghostMat)
 end
 
 function prefab.weapon_info.amethyst.stern.B()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.cannon.X(2),
 	}
 	return weapon_info
@@ -150,7 +150,7 @@ function prefab.ship.amethyst.stern.B(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Stern-B",
 		mesh = "329-7-Amethyst/Amethyst-Stern-B",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -200,7 +200,7 @@ function prefab.ship.amethyst.stern.B(scaleConst, isGhost, ghostIndex, ghostMat)
 end
 
 function prefab.weapon_info.amethyst.stern.M()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.missile.hls.X(2),
 	}
 	return weapon_info
@@ -209,7 +209,7 @@ function prefab.ship.amethyst.stern.M(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Stern-M",
 		mesh = "329-7-Amethyst/Amethyst-Stern-M",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -271,7 +271,7 @@ function prefab.ship.amethyst.stern.M(scaleConst, isGhost, ghostIndex, ghostMat)
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.stern.G()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.lightning.X(2),
 	}
 	return weapon_info
@@ -280,7 +280,7 @@ function prefab.ship.amethyst.stern.G(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Stern-G",
 		mesh = "329-7-Amethyst/Amethyst-Stern-G",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -329,7 +329,7 @@ function prefab.ship.amethyst.stern.G(scaleConst, isGhost, ghostIndex, ghostMat)
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.stern.A()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.railgun.X(2),
 	}
 	return weapon_info
@@ -338,7 +338,7 @@ function prefab.ship.amethyst.stern.A(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Stern-A",
 		mesh = "329-7-Amethyst/Amethyst-Stern-A",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -391,7 +391,7 @@ end
 
 
 function prefab.weapon_info.amethyst.stern.C()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.hangar.quartz.A(12),
 	}
 	return weapon_info
@@ -400,7 +400,7 @@ function prefab.ship.amethyst.stern.C(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Stern-C",
 		mesh = "329-7-Amethyst/Amethyst-Stern-C",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -510,7 +510,7 @@ end
 
 
 function prefab.weapon_info.amethyst.core_aft.P()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.laser.X(2),
 		prefab.weapon_info.laser.L(4),
 	}
@@ -520,7 +520,7 @@ function prefab.ship.amethyst.core_aft.P(scaleConst, isGhost, ghostIndex, ghostM
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Aft-P",
 		mesh = "329-7-Amethyst/Amethyst-Core-Aft-P",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -581,7 +581,7 @@ function prefab.ship.amethyst.core_aft.P(scaleConst, isGhost, ghostIndex, ghostM
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.core_aft.B()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.cannon.X(2),
 		prefab.weapon_info.cannon.L(2),
 		prefab.weapon_info.cannon.M(4),
@@ -592,7 +592,7 @@ function prefab.ship.amethyst.core_aft.B(scaleConst, isGhost, ghostIndex, ghostM
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Aft-B",
 		mesh = "329-7-Amethyst/Amethyst-Core-Aft-B",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -666,7 +666,7 @@ function prefab.ship.amethyst.core_aft.B(scaleConst, isGhost, ghostIndex, ghostM
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.core_aft.M()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.missile.hls.X(8),
 	}
 	return weapon_info
@@ -675,7 +675,7 @@ function prefab.ship.amethyst.core_aft.M(scaleConst, isGhost, ghostIndex, ghostM
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Aft-M",
 		mesh = "329-7-Amethyst/Amethyst-Core-Aft-M",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -747,7 +747,7 @@ function prefab.ship.amethyst.core_aft.M(scaleConst, isGhost, ghostIndex, ghostM
 end
 
 function prefab.weapon_info.amethyst.core_aft.G()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.lightning.X(3),
 		prefab.weapon_info.lightning.L(2),
 	}
@@ -757,7 +757,7 @@ function prefab.ship.amethyst.core_aft.G(scaleConst, isGhost, ghostIndex, ghostM
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Aft-G",
 		mesh = "329-7-Amethyst/Amethyst-Core-Aft-G",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -825,7 +825,7 @@ function prefab.ship.amethyst.core_aft.G(scaleConst, isGhost, ghostIndex, ghostM
 end
 
 function prefab.weapon_info.amethyst.core_aft.A()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.railgun.X(4),
 	}
 	return weapon_info
@@ -834,7 +834,7 @@ function prefab.ship.amethyst.core_aft.A(scaleConst, isGhost, ghostIndex, ghostM
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Aft-A",
 		mesh = "329-7-Amethyst/Amethyst-Core-Aft-A",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -883,7 +883,7 @@ function prefab.ship.amethyst.core_aft.A(scaleConst, isGhost, ghostIndex, ghostM
 end
 
 function prefab.weapon_info.amethyst.core_aft.C()
-	weapon_info = functions.combineWeaponInfo({
+	local weapon_info = functions.combineWeaponInfo({
 		prefab.weapon_info.hangar.citrine(2),
 		{prefab.weapon_info.hangar.quartz.G(8)},
 		{prefab.weapon_info.laser.M(2)},
@@ -895,7 +895,7 @@ function prefab.ship.amethyst.core_aft.C(scaleConst, isGhost, ghostIndex, ghostM
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Aft-C",
 		mesh = "329-7-Amethyst/Amethyst-Core-Aft-C",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -992,7 +992,7 @@ function prefab.ship.amethyst.core_aft.C(scaleConst, isGhost, ghostIndex, ghostM
 end
 
 function prefab.weapon_info.amethyst.core_fore.P()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.laser.L(4),
 		prefab.weapon_info.laser.M(2),
 		prefab.weapon_info.laser.S(4),
@@ -1003,7 +1003,7 @@ function prefab.ship.amethyst.core_fore.P(scaleConst, isGhost, ghostIndex, ghost
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Fore-P",
 		mesh = "329-7-Amethyst/Amethyst-Core-Fore-P",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1089,7 +1089,7 @@ function prefab.ship.amethyst.core_fore.P(scaleConst, isGhost, ghostIndex, ghost
 end
 
 function prefab.weapon_info.amethyst.core_fore.B()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.cannon.X(2),
 		prefab.weapon_info.cannon.M(4),
 	}
@@ -1099,7 +1099,7 @@ function prefab.ship.amethyst.core_fore.B(scaleConst, isGhost, ghostIndex, ghost
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Fore-B",
 		mesh = "329-7-Amethyst/Amethyst-Core-Fore-B",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1158,7 +1158,7 @@ function prefab.ship.amethyst.core_fore.B(scaleConst, isGhost, ghostIndex, ghost
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.core_fore.M()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.missile.vls.X(6),
 	}
 	return weapon_info
@@ -1167,7 +1167,7 @@ function prefab.ship.amethyst.core_fore.M(scaleConst, isGhost, ghostIndex, ghost
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Fore-M",
 		mesh = "329-7-Amethyst/Amethyst-Core-Fore-M",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1228,7 +1228,7 @@ function prefab.ship.amethyst.core_fore.M(scaleConst, isGhost, ghostIndex, ghost
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.core_fore.G()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.lightning.X(2),
 		prefab.weapon_info.lightning.L(2),
 	}
@@ -1238,7 +1238,7 @@ function prefab.ship.amethyst.core_fore.G(scaleConst, isGhost, ghostIndex, ghost
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Fore-G",
 		mesh = "329-7-Amethyst/Amethyst-Core-Fore-G",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1285,7 +1285,7 @@ function prefab.ship.amethyst.core_fore.G(scaleConst, isGhost, ghostIndex, ghost
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.core_fore.A()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.railgun.X(6),
 	}
 	return weapon_info
@@ -1294,7 +1294,7 @@ function prefab.ship.amethyst.core_fore.A(scaleConst, isGhost, ghostIndex, ghost
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Fore-A",
 		mesh = "329-7-Amethyst/Amethyst-Core-Fore-A",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1337,7 +1337,7 @@ function prefab.ship.amethyst.core_fore.A(scaleConst, isGhost, ghostIndex, ghost
 end
 
 function prefab.weapon_info.amethyst.core_fore.C()
-	weapon_info = functions.combineWeaponInfo({
+	local weapon_info = functions.combineWeaponInfo({
 		prefab.weapon_info.hangar.ruby(2),
 		{prefab.weapon_info.hangar.quartz.B(6)},
 		{prefab.weapon_info.laser.M(2)},
@@ -1349,7 +1349,7 @@ function prefab.ship.amethyst.core_fore.C(scaleConst, isGhost, ghostIndex, ghost
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-Fore-C",
 		mesh = "329-7-Amethyst/Amethyst-Core-Fore-C",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1435,7 +1435,7 @@ function prefab.ship.amethyst.core_fore.C(scaleConst, isGhost, ghostIndex, ghost
 end
 
 function prefab.weapon_info.amethyst.core.P()
-	weapon_info = functions.combineWeaponInfo({
+	local weapon_info = functions.combineWeaponInfo({
 		prefab.weapon_info.amethyst.core_aft.P(),
 		prefab.weapon_info.amethyst.core_fore.P(),
 	});
@@ -1446,7 +1446,7 @@ function prefab.ship.amethyst.core.P(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-P",
 		position = {0,0,0},
 		rotation = {0,0,0},
@@ -1466,7 +1466,7 @@ function prefab.ship.amethyst.core.P(scaleConst, isGhost, ghostIndex, ghostMat)
 end
 
 function prefab.weapon_info.amethyst.core.B()
-	weapon_info = functions.combineWeaponInfo({
+	local weapon_info = functions.combineWeaponInfo({
 		prefab.weapon_info.amethyst.core_aft.B(),
 		prefab.weapon_info.amethyst.core_fore.B(),
 	});
@@ -1477,7 +1477,7 @@ function prefab.ship.amethyst.core.B(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-B",
 		position = {0,0,0},
 		rotation = {0,0,0},
@@ -1497,7 +1497,7 @@ function prefab.ship.amethyst.core.B(scaleConst, isGhost, ghostIndex, ghostMat)
 end
 
 function prefab.weapon_info.amethyst.core.M()
-	weapon_info = functions.combineWeaponInfo({
+	local weapon_info = functions.combineWeaponInfo({
 		prefab.weapon_info.amethyst.core_aft.M(),
 		prefab.weapon_info.amethyst.core_fore.M(),
 	});
@@ -1508,7 +1508,7 @@ function prefab.ship.amethyst.core.M(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-M",
 		position = {0,0,0},
 		rotation = {0,0,0},
@@ -1528,7 +1528,7 @@ function prefab.ship.amethyst.core.M(scaleConst, isGhost, ghostIndex, ghostMat)
 end
 
 function prefab.weapon_info.amethyst.core.G()
-	weapon_info = functions.combineWeaponInfo({
+	local weapon_info = functions.combineWeaponInfo({
 		prefab.weapon_info.amethyst.core_aft.G(),
 		prefab.weapon_info.amethyst.core_fore.G(),
 	});
@@ -1539,7 +1539,7 @@ function prefab.ship.amethyst.core.G(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-G",
 		position = {0,0,0},
 		rotation = {0,0,0},
@@ -1559,7 +1559,7 @@ function prefab.ship.amethyst.core.G(scaleConst, isGhost, ghostIndex, ghostMat)
 end
 
 function prefab.weapon_info.amethyst.core.A()
-	weapon_info = functions.combineWeaponInfo({
+	local weapon_info = functions.combineWeaponInfo({
 		prefab.weapon_info.amethyst.core_aft.A(),
 		prefab.weapon_info.amethyst.core_fore.A(),
 	});
@@ -1570,7 +1570,7 @@ function prefab.ship.amethyst.core.A(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-A",
 		position = {0,0,0},
 		rotation = {0,0,0},
@@ -1590,7 +1590,7 @@ function prefab.ship.amethyst.core.A(scaleConst, isGhost, ghostIndex, ghostMat)
 end
 
 function prefab.weapon_info.amethyst.core.C()
-	weapon_info = functions.combineWeaponInfo({
+	local weapon_info = functions.combineWeaponInfo({
 		prefab.weapon_info.amethyst.core_aft.C(),
 		prefab.weapon_info.amethyst.core_fore.C(),
 	});
@@ -1600,7 +1600,7 @@ function prefab.ship.amethyst.core.C(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Core-C",
 		position = {0,0,0},
 		rotation = {0,0,0},
@@ -1620,7 +1620,7 @@ function prefab.ship.amethyst.core.C(scaleConst, isGhost, ghostIndex, ghostMat)
 end
 
 function prefab.weapon_info.amethyst.bow.P()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.laser.TS(1),
 	}
 	return weapon_info
@@ -1629,7 +1629,7 @@ function prefab.ship.amethyst.bow.P(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Bow-P",
 		mesh = "329-7-Amethyst/Amethyst-Bow-P",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1674,7 +1674,7 @@ function prefab.ship.amethyst.bow.P(scaleConst, isGhost, ghostIndex, ghostMat)
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.bow.B()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.cannon.TS(1),
 	}
 	return weapon_info
@@ -1683,7 +1683,7 @@ function prefab.ship.amethyst.bow.B(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Bow-B",
 		mesh = "329-7-Amethyst/Amethyst-Bow-B",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1726,7 +1726,7 @@ function prefab.ship.amethyst.bow.B(scaleConst, isGhost, ghostIndex, ghostMat)
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.bow.M()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.missile.vls.T(2),
 	}
 	return weapon_info
@@ -1735,7 +1735,7 @@ function prefab.ship.amethyst.bow.M(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Bow-M",
 		mesh = "329-7-Amethyst/Amethyst-Bow-M",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1769,7 +1769,7 @@ function prefab.ship.amethyst.bow.M(scaleConst, isGhost, ghostIndex, ghostMat)
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.bow.G()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.lightning.TS(1),
 	}
 	return weapon_info
@@ -1778,7 +1778,7 @@ function prefab.ship.amethyst.bow.G(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Bow-G",
 		mesh = "329-7-Amethyst/Amethyst-Bow-G",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1821,7 +1821,7 @@ function prefab.ship.amethyst.bow.G(scaleConst, isGhost, ghostIndex, ghostMat)
 	return prefab_part
 end
 function prefab.weapon_info.amethyst.bow.A()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.railgun.TS(1),
 	}
 	return weapon_info
@@ -1830,7 +1830,7 @@ function prefab.ship.amethyst.bow.A(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Bow-A",
 		mesh = "329-7-Amethyst/Amethyst-Bow-A",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
@@ -1876,7 +1876,7 @@ function prefab.ship.amethyst.bow.A(scaleConst, isGhost, ghostIndex, ghostMat)
 end
 
 function prefab.weapon_info.amethyst.bow.C()
-	weapon_info = {
+	local weapon_info = {
 		prefab.weapon_info.hangar.quartz.P(10),
 		-- prefab.weapon_info.laser.S(2),
 		-- prefab.weapon_info.missile.hls.S(4),
@@ -1887,7 +1887,7 @@ function prefab.ship.amethyst.bow.C(scaleConst, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name = "Amethyst-Bow-C",
 		mesh = "329-7-Amethyst/Amethyst-Bow-C",
 		materials = {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
