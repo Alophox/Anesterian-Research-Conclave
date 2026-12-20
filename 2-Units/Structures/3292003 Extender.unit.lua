@@ -138,7 +138,7 @@ return {
 		forceShockwave = false,
 		preventShockwave = false,
 		deathUnitSpawnDoNotRandomiseRotation = false,
-		deathUnitSpawnTypeID = -1,
+		-- deathUnitSpawnTypeID = -1,
 		invulnerable = false,
 		unkillable = false,
 		death_countdown = 0,
