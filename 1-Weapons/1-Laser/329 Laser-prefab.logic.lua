@@ -25,8 +25,30 @@ function prefab.weapon.laser_effect(mesh)
 			intensity = 3;			-- The brightness of the laser colour.
 			useWeaponLaserDescription = true, --If true, will ignore it's own laserDescription and use the weapon's defined one.
 			laserDescription = { 		--"laser" description, but is actually a maleable visual effect.
-			}, 
-		}
+			},
+		},
+
+		-- laserTrail = {
+		-- 	type = "PARTICLE",
+		-- 	distancePerParticle = .2,
+		-- 	randomRadius = 0,
+		-- 	randomOffsetForwardBack = 0,
+		-- 	ignoreBarrelPositionRotation = false,
+		-- 	noRescaleLength = 0,
+		-- 	ribbonRenderingEffect = "SMOKE",
+		-- 	colourStart = {1,1,1},
+		-- 	colourEnd = {1,1,1},
+		-- 	opacity = 1,
+		-- 	graininess = 10,
+		-- 	lifetime = .1,
+		-- 	grainSizeMult = 1,
+		-- 	grainIntensity = 10,
+		-- 	ribbonNoiseSpeed = 100,
+		-- 	-- participateInImpactBudget = true,
+		-- 	-- impactProminence = 1,
+		-- 	scaleStart = 1,
+		-- 	scaleEnd = 1,
+		-- },
 	}
 end
 
