@@ -58,7 +58,7 @@ return {
 			shred = 0,
 			heat = 0,
 			vulnerability = 0,
-			decloak = 1.0,
+			decloak = true,
 			targetingPriorityMultiplier = 0,
 			impulseForce = 50.
 		},

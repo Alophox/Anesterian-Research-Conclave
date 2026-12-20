@@ -192,7 +192,7 @@ function prefab.weapon.special.sensor_em(pos, rot, sca, isGhost, ghostIndex, gho
 					doDamageToEntityOnDeath = true, -- bool
 					damageToEntityOnDeath = {       -- damage table
 						isNondamaging = false, instances = 1, damage = 0, piercing = 0,
-						shred = 0, heat = 0, vulnerability = 0, decloak = 0,
+						shred = 0, heat = 0, vulnerability = 0, decloak = false,
 						targetingPriorityMultiplier = 0, impulseForce = 0,
 					},
 				},
@@ -230,7 +230,7 @@ function prefab.weapon.special.sensor_gravitic(pos, rot, sca, isGhost, ghostInde
 					doDamageToEntityOnDeath = true, -- bool
 					damageToEntityOnDeath = {       -- damage table
 						isNondamaging = false, instances = 1, damage = 0, piercing = 0,
-						shred = 0, heat = 0, vulnerability = 0, decloak = 0,
+						shred = 0, heat = 0, vulnerability = 0, decloak = false,
 						targetingPriorityMultiplier = 0, impulseForce = 0,
 					},
 				},
@@ -268,7 +268,7 @@ function prefab.weapon.special.sensor_subspace(pos, rot, sca, isGhost, ghostInde
 					doDamageToEntityOnDeath = true, -- bool
 					damageToEntityOnDeath = {       -- damage table
 						isNondamaging = false, instances = 1, damage = 0, piercing = 0,
-						shred = 0, heat = 0, vulnerability = 0, decloak = 0,
+						shred = 0, heat = 0, vulnerability = 0, decloak = false,
 						targetingPriorityMultiplier = 0, impulseForce = 0,
 					},
 				},
@@ -306,7 +306,7 @@ function prefab.weapon.special.sensor_tachyon(pos, rot, sca, isGhost, ghostIndex
 					doDamageToEntityOnDeath = true, -- bool
 					damageToEntityOnDeath = {       -- damage table
 						isNondamaging = false, instances = 1, damage = 0, piercing = 0,
-						shred = 0, heat = 0, vulnerability = 0, decloak = 0,
+						shred = 0, heat = 0, vulnerability = 0, decloak = false,
 						targetingPriorityMultiplier = 0, impulseForce = 0,
 					},
 				},

@@ -88,7 +88,7 @@ return {
 				doDamageToEntityOnDeath = true, -- bool
 				damageToEntityOnDeath = {       -- damage table
 					isNondamaging = false, instances = 1, damage = 100, piercing = 0,
-					shred = 0, heat = 0, vulnerability = 0, decloak = 0,
+					shred = 0, heat = 0, vulnerability = 0, decloak = false,
 					targetingPriorityMultiplier = 0, impulseForce = 0,
 				},
 			},
@@ -274,7 +274,7 @@ return {
 			shred = 0,           --Destroy this much armour * class shred resistance. Negative heals armour.
 			heat = 20,           --Apply this much heat. Health is heat capacity.
 			vulnerability = 0.3, --Negate this much armour.
-			decloak = 1.0,       --Reduce target cloak by this amount.
+			decloak = true,       --Reduce target cloak by this amount.
 			targetingPriorityMultiplier = 0, --Temporarily make the target this much more attractive a target.
 			impulseForce = 50    --Apply this much push force.
 		},

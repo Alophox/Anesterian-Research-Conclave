@@ -328,7 +328,7 @@ return {
 			shred = weaponStats.CDMult[weaponConst.size] * weaponStats.missile.baseShred / (weaponStats.missile.instances[weaponConst.size]),
 			heat = weaponStats.damageMult[weaponConst.size] * weaponStats.missile.baseHeat / (weaponStats.missile.instances[weaponConst.size]),
 			vulnerability = 0,
-			decloak = 1.0,
+			decloak = true,
 			targetingPriorityMultiplier = 0.1,
 			impulseForce = weaponStats.missile.impulse * weaponStats.damageMult[weaponConst.size]
 		},

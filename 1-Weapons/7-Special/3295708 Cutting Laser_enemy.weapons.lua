@@ -58,7 +58,7 @@ return {
 			shred = weaponStats.cuttingLaser.baseShred * weaponStats.damageMult[weaponConst.size] / weaponStats.cuttingLaser.instances,                      -- float: Destroy this much armour * class shred resistance. Negative heals armour.
 			heat = (weaponStats.damageMult[weaponConst.size] * weaponStats.cuttingLaser.baseHeat / (weaponStats.cuttingLaser.baseDuration / weaponStats.cuttingLaser.secondsPerShot))/weaponStats.cuttingLaser.instances/weaponStats.cuttingLaser.shotsPerBurst[weaponConst.size],                          -- float: Apply this much heat. Health is heat capacity.
 			vulnerability = 0,               -- float: Negate this much armour. Negative vulnerability is CAPTURE.
-			decloak = 1.0,                     -- float: Reduce target cloak by this amount. Unused.
+			decloak = true,                     -- float: Reduce target cloak by this amount. Unused.
 			targetingPriorityMultiplier = 1,   -- float: Temporarily make the target this much more attractive a target.
 			impulseForce = 0                 -- float: Apply this much push force. This is reduced by target mass like normal physics.
 		},

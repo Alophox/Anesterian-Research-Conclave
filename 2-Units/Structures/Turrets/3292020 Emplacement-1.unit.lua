@@ -86,7 +86,7 @@ return {
 				doDamageToEntityOnDeath = true,
 				damageToEntityOnDeath = {
 					isNondamaging = true, instances = 1, damage = 0, piercing = -9999999999,
-					shred = 0, heat = 0, vulnerability = 0, decloak = 0,
+					shred = 0, heat = 0, vulnerability = 0, decloak = false,
 					targetingPriorityMultiplier = 0, impulseForce = 0,
 				},
 			},

@@ -108,7 +108,7 @@ return {
         --         doDamageToEntityOnDeath = false, -- bool
         --         damageToEntityOnDeath = {       -- damage table
         --             isNondamaging = false, instances = 1, damage = 0, piercing = 0,
-        --             shred = 0, heat = 0, vulnerability = 0, decloak = 0,
+        --             shred = 0, heat = 0, vulnerability = 0, decloak = false,
         --             targetingPriorityMultiplier = 0, impulseForce = 0,
         --         },
         --     },
@@ -217,7 +217,7 @@ return {
         deathExplosionAOE = { maximumDegrees = 0, radiusOuter = 0, radiusInner = 0, friendlyFire = false, waveSteps = 0, waveSeconds = 0 }, -- decimals/bools/ints
         deathExplosionDamage = { -- damage data decimals/ints
             isNondamaging = false, instances = 1, damage = 0, piercing = 0, shred = 0, heat = 0,
-            vulnerability = 0, decloak = 0, targetingPriorityMultiplier = 0, impulseForce = 0
+            vulnerability = 0, decloak = false, targetingPriorityMultiplier = 0, impulseForce = 0
         },
         deathExplosionFriendlyFire        = false, -- bool
         deathUnitSpawnDoNotRandomiseRotation = false, -- bool
