@@ -161,7 +161,7 @@ return {
 	},
 
 	-- 🟦 STRUCTURE
-	isStructure = true,
+	isStructure = false,
 	structure = {
 		type = "DEFENSE", --NONE, ECONOMY, PRODUCTION, DEFENCE, OFFENCE, UTILITY, EXTENDER
 		rectangle = {0,0}, 		-- optional, float2: xz dimensions of the influence, facing ^
