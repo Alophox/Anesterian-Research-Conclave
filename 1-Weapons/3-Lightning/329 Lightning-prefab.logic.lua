@@ -27,7 +27,7 @@ function prefab.weapon.lightning.D(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Small Turret Base",
 		-- mesh      = "329-Turrets-1/Turret-1-Base",
 		-- materials = { "329_MT_arc_hull",  "329_MT_arc_teamColour", "329_MT_arc_teamGlow", "329_MT_arc_hull_dark" },
@@ -77,7 +77,7 @@ function prefab.weapon.lightning.S(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Small Turret Base",
 		mesh      = "329-Turrets-1/Turret-1-Base",
 		materials = { "329_MT_arc_hull",  "329_MT_arc_teamColour", "329_MT_arc_teamGlow", "329_MT_arc_hull_dark" },
@@ -151,7 +151,7 @@ function prefab.weapon.lightning.M(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Medium Turret Base",
 		mesh      = "329-Turrets-3/Turret-3-Base",
 		materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow", "329_MT_arc_hull_dark", "329_MT_arc_teamColour", },
@@ -249,7 +249,7 @@ function prefab.weapon.lightning.L(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Turret-top-base",
 		mesh      = "329-Turrets-5/Turret-5-Base",
 		materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
@@ -357,7 +357,7 @@ function prefab.weapon.lightning.X(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Turret-top-base",
 		mesh      = "329-Turrets-7/Turret-7-Base",
 		materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
@@ -508,7 +508,7 @@ function prefab.weapon.lightning.XS(pos, rot, sca, isGhost, ghostIndex, ghostMat
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Turret-top-base",
 		-- mesh      = "329-Turrets-5/Turret-5-Base",
 		-- materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
@@ -575,7 +575,7 @@ function prefab.weapon.lightning.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat
 	if(ghostIndex==nil) then ghostIndex=0 end
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
-	prefab_part = {
+	local prefab_part = {
 		name	= "Turret-top-base",
 		-- mesh      = "329-Turrets-5/Turret-5-Base",
 		-- materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
