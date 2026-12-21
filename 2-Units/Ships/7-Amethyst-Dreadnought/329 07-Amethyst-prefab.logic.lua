@@ -1639,27 +1639,11 @@ function prefab.ship.amethyst.bow.P(scaleConst, isGhost, ghostIndex, ghostMat)
 		parts={
 
 			prefab.weapon.laser.TS(
-				{ 0, 0, 14 },
+				{ 0, 0, 14.25 },
 				{ 0, 0, 0 },
 				{ 1, 1, 1 },
 				isGhost, ghostIndex, ghostMat
 			),
-			{
-				name = "Spinal",
-				position = {0,0,0},
-				rotation = {0,0,0},
-				scale = {1, 1, 1},
-				parts={
-			{
-				name = "Spinal Barrel",
-				mesh = "329-6-Sapphire/Spinal-Barrel",
-				materials = isGhost and {"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,} or {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
-				position = {0,0,14.5},
-				rotation = {0,90,0},
-				scale = {1, 1, 1},
-			},
-			
-		}},
 
 			prefab.ship.amethyst.bow.P(.1, isGhost, ghostIndex-1, ghostMat),
 
@@ -1698,22 +1682,6 @@ function prefab.ship.amethyst.bow.B(scaleConst, isGhost, ghostIndex, ghostMat)
 				{ 1, 1, 1 },
 				isGhost, ghostIndex, ghostMat
 			),
-			-- {
-			-- 	name = "Spinal",
-			-- 	position = {0,0,0},
-			-- 	rotation = {0,0,0},
-			-- 	scale = {1, 1, 1},
-			-- 	parts={
-			-- 		{
-			-- 			name = "Spinal Barrel",
-			-- 			mesh = "329-Turrets-9/Turret-9-Base-Spinal",
-			-- 			materials = isGhost and {"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,} or {"329_MT_arc_hull_dark", "329_MT_arc_hull","329_MT_arc_teamColour","329_MT_arc_teamGlow", },
-			-- 			position = {0,0,14.5},
-			-- 			rotation = {0,90,0},
-			-- 			scale = {1, 1, 1},
-			-- 		},
-			-- 	}
-			-- },
 
 			prefab.ship.amethyst.bow.B(.1, isGhost, ghostIndex-1, ghostMat),
 		}
@@ -1789,26 +1757,11 @@ function prefab.ship.amethyst.bow.G(scaleConst, isGhost, ghostIndex, ghostMat)
 		parts={
 
 			prefab.weapon.lightning.TS(
-				{ 0, 0, 14 },
+				{ 0, 0, 14.25 },
 				{ 0, 0, 0 },
-				{ 1, 1, 1 },
+				{ 1.001, 1.001, 1 },
 				isGhost, ghostIndex, ghostMat
 			),
-			{
-				name = "Spinal",
-				position = {0,0,0},
-				rotation = {0,0,0},
-				scale = {1, 1, 1},
-				parts={
-			{
-				name = "Spinal Barrel",
-				mesh = "329-6-Sapphire/Spinal-Barrel",
-				materials = isGhost and {"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,} or {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
-				position = {0,0,14.5},
-				rotation = {0,90,0},
-				scale = {1, 1, 1},
-			},
-		}},
 
 			prefab.ship.amethyst.bow.G(.1, isGhost, ghostIndex-1, ghostMat),
 		}
@@ -1846,22 +1799,6 @@ function prefab.ship.amethyst.bow.A(scaleConst, isGhost, ghostIndex, ghostMat)
 				{ 1, 1, 1 },
 				isGhost, ghostIndex, ghostMat
 			),
-
-		-- 	{
-		-- 		name = "Spinal",
-		-- 		position = {0,0,0},
-		-- 		rotation = {0,0,0},
-		-- 		scale = {1, 1, 1},
-		-- 		parts={
-		-- 	{
-		-- 		name = "Spinal Barrel",
-		-- 		mesh = "329-6-Sapphire/Spinal-Barrel",
-		-- 		materials = isGhost and {"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,"329_MT_arc_"..ghostIndex.."_"..ghostMat,} or {"329_MT_arc_hull_dark","329_MT_arc_teamGlow", "329_MT_arc_hull", "329_MT_arc_teamColour", },
-		-- 		position = {0,0,14.5},
-		-- 		rotation = {0,90,0},
-		-- 		scale = {1, 1, 1},
-		-- 	},
-		-- }},
 
 			prefab.ship.amethyst.bow.A(.1, isGhost, ghostIndex-1, ghostMat),
 

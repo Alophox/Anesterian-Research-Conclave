@@ -8,6 +8,7 @@ function prefab.weapon.laser_effect(mesh)
 		["M"] = "329-Turrets-1/Turret-3-Laser-Effect-Mono",
 		["L"] = "329-Turrets-1/Turret-5-Laser-Effect-Mono",
 		["X"] = "329-Turrets-1/Turret-5-Laser-Effect-Mono",
+		["T"] = "329-Turrets-1/Turret-9-Laser-Effect-Mono",
 	}
 	return {
 		name		 = "Turret Laser",
@@ -556,9 +557,9 @@ function prefab.weapon.laser.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat) --
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
 	local prefab_part = {
-		name	= "Titanic Laser Base",
-		-- mesh      = "329-Turrets-5/Turret-5-Base",
-		-- materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
+		name	= "Titanic Laser Spinal Base",
+		mesh      = "329-Turrets-9/Turret-9-Base-Spinal-Mono",
+		materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
 		position  = pos,    	-- float3: XYZ Relative local position of this object. Copy positions from Blender to help you out. NOTICE: Blender uses +Z as up, but this is converted to +Y (is up) when used in game.
 		rotation  = rot,        			-- float3: XYZ Eular Angles, will apply rotation ZXY. Relative local rotation of this object.
 		scale 	= sca,					-- float3: XYZ The nonuniform scale of the part, relative to it's parent's scale.
@@ -591,7 +592,15 @@ function prefab.weapon.laser.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat) --
 				},
 
 				parts = {
-					prefab.weapon.laser_effect(),
+					{
+						name      = "Turret Barrel Center",
+						mesh      = "329-Turrets-9/Turret-9-Laser-Mono",
+						materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
+						position  = { 0, 0, 0 },
+						rotation  = { 0, 0, 0 },
+						scale 	= { 1, 1, 1 },
+					},
+					prefab.weapon.laser_effect("T"),
 				},
 			},
 		}

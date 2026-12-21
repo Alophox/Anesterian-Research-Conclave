@@ -576,9 +576,9 @@ function prefab.weapon.lightning.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat
 	if(ghostMat==nil) then ghostMat="build" end
 	if(ghostIndex < 0) then return {}; end
 	local prefab_part = {
-		name	= "Turret-top-base",
-		-- mesh      = "329-Turrets-5/Turret-5-Base",
-		-- materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
+		name	= "Titanic Breach Cannon Spinal Base",
+		mesh      = "329-Turrets-9/Turret-9-Base-Spinal-Mono",
+		materials = { "329_MT_arc_hull_dark", "329_MT_arc_hull", "329_MT_arc_teamColour", "329_MT_arc_teamGlow", },
 		position  = pos,    	-- float3: XYZ Relative local position of this object. Copy positions from Blender to help you out. NOTICE: Blender uses +Z as up, but this is converted to +Y (is up) when used in game.
 		rotation  = rot,        			-- float3: XYZ Eular Angles, will apply rotation ZXY. Relative local rotation of this object.
 		scale 	= sca,					-- float3: XYZ The nonuniform scale of the part, relative to it's parent's scale.
@@ -611,13 +611,21 @@ function prefab.weapon.lightning.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat
 				},
 
 				parts = {
-					{	name = "Turret Muzzle",	position = { 0, 0, 0 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{	name = "Turret Muzzle",	position = { 0, 0, 0 },	rotation = { 0, 0, 51 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{	name = "Turret Muzzle",	position = { 0, 0, 0 },	rotation = { 0, 0, 103 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{	name = "Turret Muzzle",	position = { 0, 0, 0 },	rotation = { 0, 0, 154 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{	name = "Turret Muzzle",	position = { 0, 0, 0 },	rotation = { 0, 0, 206 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{	name = "Turret Muzzle",	position = { 0, 0, 0 },	rotation = { 0, 0, 257 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{	name = "Turret Muzzle",	position = { 0, 0, 0 },	rotation = { 0, 0, 309 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{
+						name      = "Turret Barrel Center",
+						mesh      = "329-Turrets-9/Turret-9-Lightning-Mono",
+						materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
+						position  = { 0, 0, .75 },
+						rotation  = { 0, 0, 0 },
+						scale 	= { 1, 1, 1 },
+					},
+					{	name = "Turret Muzzle",	position = { 0, 0, 0.75 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{	name = "Turret Muzzle",	position = { 0, 0, 0.75 },	rotation = { 0, 0, 51 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{	name = "Turret Muzzle",	position = { 0, 0, 0.75 },	rotation = { 0, 0, 103 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{	name = "Turret Muzzle",	position = { 0, 0, 0.75 },	rotation = { 0, 0, 154 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{	name = "Turret Muzzle",	position = { 0, 0, 0.75 },	rotation = { 0, 0, 206 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{	name = "Turret Muzzle",	position = { 0, 0, 0.75 },	rotation = { 0, 0, 257 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{	name = "Turret Muzzle",	position = { 0, 0, 0.75 },	rotation = { 0, 0, 309 },	scale = { 1, 1, 1 },	barrel = true,	},
 					
 					prefab.weapon.lightning_effect(1),
 					prefab.weapon.lightning_effect(2),
