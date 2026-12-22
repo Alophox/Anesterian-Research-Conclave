@@ -482,6 +482,7 @@ function prefab.weapon.missile.trail(pos, rot, sca, color)
 			motionEmitter = {
 				particleType = "RIBBON",        -- enum EMITTERTYPE -- PARTICLE, RIBBON, PULSE
 				ribbonRenderingEffect = "SMOKE",
+				emitOnlyWhenFowardThrust = true,
 
 				ribbonNoiseSpeed = -1,
 				edgeGradientSmoothness = .5,
