@@ -95,18 +95,18 @@ return {
 		--Visuals
 		sizeInUnits = .05,         --Controls laser width, 
 		lifetime = .2,            --Controls how long the laser lasts,
-		impactSize = 1,          --For LASERS, TESLA, controls the size of the impact effect.
+		impactSize = .55,          --For LASERS, TESLA, controls the size of the impact effect.
 		impactDuration = 0.2,    --Seconds, controls how long the impact effect lasts.
-		disableImpactEffect = true,  --As on the tin.
+		disableImpactEffect = false,  --As on the tin.
 		disableImpactFlash = true,    --Prevents the bright white explosion core.
-		impactEffectType = "EXPLOSION"; --EXPLOSION, EXPLOSION_LOWPOLY, SHOCKWAVE, FLASH, FLAK, SPARKS, FISHEXPLOSION, WARP
+		impactEffectType = "POINTSHADOW"; --EXPLOSION, EXPLOSION_LOWPOLY, SHOCKWAVE, FLASH, FLAK, SPARKS, FISHEXPLOSION, WARP
 
 		--Laser Visuals defaults.
 		--If a laserDescription part is tagged as "use parent laserDescription" then it will use this.
 		laserDescription = { 		--"laser" description, but is actually a maleable visual effect.
 						duration = .2,			--seconds
 						opacity = .7,			--float, 0-1
-						diameter = .45,			--relative to turret scale
+						diameter = .55,			--relative to turret scale
 						offset = 0,			--relative to the barrel it gets fired from's facing.
 						rotateZ = true,		--Rotate the effect once randomly on the z axis when used.
 						rotateZUpdate = false,	--Continuously rotate the effect on the z axis when used.

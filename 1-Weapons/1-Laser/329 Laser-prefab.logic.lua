@@ -28,28 +28,52 @@ function prefab.weapon.laser_effect(mesh)
 			laserDescription = { 		--"laser" description, but is actually a maleable visual effect.
 			},
 		},
+	}
+end
 
-		-- laserTrail = {
-		-- 	type = "PARTICLE",
-		-- 	distancePerParticle = .2,
-		-- 	randomRadius = 0,
-		-- 	randomOffsetForwardBack = 0,
-		-- 	ignoreBarrelPositionRotation = false,
-		-- 	noRescaleLength = 0,
-		-- 	ribbonRenderingEffect = "SMOKE",
-		-- 	colourStart = {1,1,1},
-		-- 	colourEnd = {1,1,1},
-		-- 	opacity = 1,
-		-- 	graininess = 10,
-		-- 	lifetime = .1,
-		-- 	grainSizeMult = 1,
-		-- 	grainIntensity = 10,
-		-- 	ribbonNoiseSpeed = 100,
-		-- 	-- participateInImpactBudget = true,
-		-- 	-- impactProminence = 1,
-		-- 	scaleStart = 1,
-		-- 	scaleEnd = 1,
-		-- },
+function prefab.weapon.laser_impact(mesh)
+	return {
+		name = "impact",
+		laserTrail = {
+			type = "PARTICLE",
+			distancePerParticle = 0.15,
+			instability = { 0, 0 },
+			ejectionVelocity = -0.1,
+			ejectionVelocityAwayFromEmitter = false,
+			ejectionVelocitySpreadDegrees = 45,
+			inheritEmitterVelocity = true,
+			randomRadius = 0.015,
+			randomOffsetForwardBack = 0.03,
+			randomScaleMinFraction = 0.1,
+			spawnAsIndependent = true,
+			enableMultiTrails = true,
+			spawnFromImpact = true,
+			ignoreBarrelPositionRotation = false,
+			spawnEveryXShots = 2,
+			noRescaleLength = 0.15,
+			widthCollapseDelay = 0.3,
+			ribbonRenderingEffect = "CLEAN",
+			colourStart = { 1, 1, 1 },
+			colourEnd = { 1, 1, 1 },
+			opacity = 0.1,
+			edgeGradientSmoothness = 5,
+			graininess = 0.07,
+			scaleStart = 0.01*weaponStats.damageMult[mesh],
+			scaleEnd = .1*weaponStats.damageMult[mesh],
+			lifetime = .5,
+			startTaperLengthSeconds = 0,
+			startTaperWidthFraction = 0,
+			startFadeInSeconds = .05,
+			fadeCurveType = "HoldThenFade",
+			fadeCurve = 2,
+			grainSizeMult = 0.8,
+			grainIntensity = 1,
+			ribbonNoiseScaleFactor = 0,
+			ribbonNoiseSpeed = 0,
+			participateInImpactBudget = true,
+			impactProminence = .5,
+		},
+
 	}
 end
 
@@ -94,6 +118,7 @@ function prefab.weapon.laser.D(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 
 				parts = {
 					prefab.weapon.laser_effect(),
+					prefab.weapon.laser_impact("D"),
 				},
 			},
 		}
@@ -166,6 +191,7 @@ function prefab.weapon.laser.S(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 					},
 
 					prefab.weapon.laser_effect(),
+					prefab.weapon.laser_impact("S"),
 				},
 			},
 		}
@@ -259,10 +285,15 @@ function prefab.weapon.laser.M(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 					-- {	name = "Turret Muzzle",	position = { -.15, 0, 1.35 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 
 					-- prefab.weapon.laser_effect("M"),
+					prefab.weapon.laser_impact("M"),
 					prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_impact("M"),
 					-- prefab.weapon.laser_effect("M"),
-					-- prefab.weapon.laser_effect(),
-					-- prefab.weapon.laser_effect(),
+					-- prefab.weapon.laser_impact("M"),
+					-- prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_impact("M"),
+					-- prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_impact("M"),
 				},
 			},
 		}
@@ -363,14 +394,23 @@ function prefab.weapon.laser.L(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 					-- {	name = "Turret Muzzle",	position = { .375, 0, 1.7125 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 					
 					prefab.weapon.laser_effect("L"),
+					prefab.weapon.laser_impact("L"),
 					-- prefab.weapon.laser_effect("L"),
+					-- prefab.weapon.laser_impact("L"),
 					-- prefab.weapon.laser_effect("L"),
+					-- prefab.weapon.laser_impact("L"),
 					-- prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_impact("M"),
 					-- prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_impact("M"),
 					-- prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_impact("M"),
 					-- prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_impact("M"),
 					-- prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_impact("M"),
 					-- prefab.weapon.laser_effect("M"),
+					-- prefab.weapon.laser_impact("M"),
 				},
 			},
 		}
@@ -486,9 +526,13 @@ function prefab.weapon.laser.X(pos, rot, sca, isGhost, ghostIndex, ghostMat) --{
 					
 					
 					prefab.weapon.laser_effect("X"),
+					prefab.weapon.laser_impact("X"),
 					-- prefab.weapon.laser_effect("X"),
+					-- prefab.weapon.laser_impact("X"),
 					-- prefab.weapon.laser_effect("X"),
+					-- prefab.weapon.laser_impact("X"),
 					-- prefab.weapon.laser_effect("X"),
+					-- prefab.weapon.laser_impact("X"),
 				},
 			},
 		}
@@ -541,6 +585,7 @@ function prefab.weapon.laser.XS(pos, rot, sca, isGhost, ghostIndex, ghostMat) --
 
 				parts = {
 					prefab.weapon.laser_effect(),
+					prefab.weapon.laser_impact("X"),
 				},
 			},
 		}
@@ -601,6 +646,7 @@ function prefab.weapon.laser.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat) --
 						scale 	= { 1, 1, 1 },
 					},
 					prefab.weapon.laser_effect("T"),
+					prefab.weapon.laser_impact("T"),
 				},
 			},
 		}
