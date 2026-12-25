@@ -1676,12 +1676,14 @@ function prefab.ship.amethyst.bow.B(scaleConst, isGhost, ghostIndex, ghostMat)
 		scale = {.1/scaleConst,.1/scaleConst,.1/scaleConst},
 		parts={
 
+
 			prefab.weapon.cannon.TS(
 				{ 0, 0, 14.25 },
 				{ 0, 0, 0 },
 				{ 1, 1, 1 },
 				isGhost, ghostIndex, ghostMat
 			),
+
 
 			prefab.ship.amethyst.bow.B(.1, isGhost, ghostIndex-1, ghostMat),
 		}

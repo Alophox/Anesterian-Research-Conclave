@@ -512,77 +512,95 @@ function prefab.weapon.cannon.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat)
 	else
 		prefab_part.parts={
 			{
-				name      = "Turret-top",
-				position  = { 0, 0, 0 },    	-- float3: XYZ Relative local position of this object. Copy positions from Blender to help you out. NOTICE: Blender uses +Z as up, but this is converted to +Y (is up) when used in game.
-				rotation  = { 0, 0, 0 },        			-- float3: XYZ Eular Angles, will apply rotation ZXY. Relative local rotation of this object.
-				scale 	= { .9999, .9999, 1 },					-- float3: XYZ The nonuniform scale of the part, relative to it's parent's scale.
+				parts={
+					{
 
-				weapon    = {
-					weaponID = 3295405, --int: The weaponData id to be used for this weapon.
-					turnSpeed = weaponStats.baseTracking*weaponStats.cannon.trackingMult.T, 	--float: Degrees per second.
-					turnMode = "Linear", --string enum: Linear / Acceleration
-					turnInstant = false, --bool: Ignore turn speed, snap to target. (Beam Spire, point defence)
-					mountAngles = { -- Weapon's firing angles in degrees. Won't aquire targets outside this field of view.
-						left = 5, --float:
-						right = 5,--float:
-						up = 5,	 --float:
-						down = 5  --float:
+						rotate = {
+							timeStepSeconds = .01,             -- decimal
+							degreeRotationPerSecond = { 0,0,6 }, -- decimals (x,y,z)
+						},
+						parts={
+							
+							{
+								name      = "Turret-top",
+								position  = { 0, 0, 0 },    	-- float3: XYZ Relative local position of this object. Copy positions from Blender to help you out. NOTICE: Blender uses +Z as up, but this is converted to +Y (is up) when used in game.
+								rotation  = { 0, 0, 0 },        			-- float3: XYZ Eular Angles, will apply rotation ZXY. Relative local rotation of this object.
+								scale 	= { .9999, .9999, 1 },					-- float3: XYZ The nonuniform scale of the part, relative to it's parent's scale.
+								-- rotate = {
+								-- 	timeStepSeconds = .01,             -- decimal
+								-- 	degreeRotationPerSecond = { 0,0,-3 }, -- decimals (x,y,z)
+								-- },
+								weapon    = {
+									weaponID = 3295405, --int: The weaponData id to be used for this weapon.
+									turnSpeed = weaponStats.baseTracking*weaponStats.cannon.trackingMult.T, 	--float: Degrees per second.
+									turnMode = "Linear", --string enum: Linear / Acceleration
+									turnInstant = false, --bool: Ignore turn speed, snap to target. (Beam Spire, point defence)
+									mountAngles = { -- Weapon's firing angles in degrees. Won't aquire targets outside this field of view.
+										left = 5, --float:
+										right = 5,--float:
+										up = 5,	 --float:
+										down = 5  --float:
+									},
+								},
+		
+								parts = {
+									{
+										name      = "Turret Barrel Center",
+										mesh      = "329-Turrets-9/Turret-9-Cannon",
+										materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
+										position  = { 0, 0, .75 },
+										rotation  = { 0, 0, 0 },
+										scale 	= { 1, 1, 1 },
+									},
+									{	name = "Turret Muzzle",	position = { 0, 0, .75+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+									{
+										name      = "Turret Barrel Left",
+										mesh      = "329-Turrets-9/Turret-9-Cannon",
+										materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
+										position  = { -0.475*2, 0, -.5 },
+										rotation  = { 0, 0, 0 },
+										scale 	= { 1, 1, 1 },
+									},
+									{	name = "Turret Muzzle",	position = { -0.475*2, 0, -.5+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+									{
+										name      = "Turret Barrel Right",
+										mesh      = "329-Turrets-9/Turret-9-Cannon",
+										materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
+										position  = { 0.475*2, 0, -.5 },
+										rotation  = { 0, 0, 0 },
+										scale 	= { 1, 1, 1 },
+									},
+									{	name = "Turret Muzzle",	position = { 0.475*2, 0, -.5+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+									{
+										name      = "Turret Barrel Bottom",
+										mesh      = "329-Turrets-9/Turret-9-Cannon",
+										materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
+										position  = { 0, -0.475*2, -.5 },
+										rotation  = { 0, 0, 0 },
+										scale 	= { 1, 1, 1 },
+									},
+									{	name = "Turret Muzzle",	position = { 0, -0.475*2, -.5+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+									{
+										name      = "Turret Barrel Top",
+										mesh      = "329-Turrets-9/Turret-9-Cannon",
+										materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
+										position  = { 0, 0.475*2, -.5 },
+										rotation  = { 0, 0, 0 },
+										scale 	= { 1, 1, 1 },
+									},
+									{	name = "Turret Muzzle",	position = { 0, 0.475*2, -.5+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+									prefab.weapon.cannon_effect(1.6),
+									prefab.weapon.cannon_effect(1.6),
+									prefab.weapon.cannon_effect(1.6),
+									prefab.weapon.cannon_effect(1.6),
+									prefab.weapon.cannon_effect(1.6),
+								},
+							},
+						}
 					},
-				},
+				}
+			}
 
-				parts = {
-					{
-						name      = "Turret Barrel Center",
-						mesh      = "329-Turrets-9/Turret-9-Cannon",
-						materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
-						position  = { 0, 0, .75 },
-						rotation  = { 0, 0, 0 },
-						scale 	= { 1, 1, 1 },
-					},
-					{	name = "Turret Muzzle",	position = { 0, 0, .75+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{
-						name      = "Turret Barrel Left",
-						mesh      = "329-Turrets-9/Turret-9-Cannon",
-						materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
-						position  = { -0.475*2, 0, -.5 },
-						rotation  = { 0, 0, 0 },
-						scale 	= { 1, 1, 1 },
-					},
-					{	name = "Turret Muzzle",	position = { -0.475*2, 0, -.5+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{
-						name      = "Turret Barrel Right",
-						mesh      = "329-Turrets-9/Turret-9-Cannon",
-						materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
-						position  = { 0.475*2, 0, -.5 },
-						rotation  = { 0, 0, 0 },
-						scale 	= { 1, 1, 1 },
-					},
-					{	name = "Turret Muzzle",	position = { 0.475*2, 0, -.5+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{
-						name      = "Turret Barrel Bottom",
-						mesh      = "329-Turrets-9/Turret-9-Cannon",
-						materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
-						position  = { 0, -0.475*2, -.5 },
-						rotation  = { 0, 0, 0 },
-						scale 	= { 1, 1, 1 },
-					},
-					{	name = "Turret Muzzle",	position = { 0, -0.475*2, -.5+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
-					{
-						name      = "Turret Barrel Top",
-						mesh      = "329-Turrets-9/Turret-9-Cannon",
-						materials = { "329_MT_arc_hull", "329_MT_arc_teamGlow" },
-						position  = { 0, 0.475*2, -.5 },
-						rotation  = { 0, 0, 0 },
-						scale 	= { 1, 1, 1 },
-					},
-					{	name = "Turret Muzzle",	position = { 0, 0.475*2, -.5+4.06875 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
-					prefab.weapon.cannon_effect(1.6),
-					prefab.weapon.cannon_effect(1.6),
-					prefab.weapon.cannon_effect(1.6),
-					prefab.weapon.cannon_effect(1.6),
-					prefab.weapon.cannon_effect(1.6),
-				},
-			},
 		}
 	end
 	return prefab_part
