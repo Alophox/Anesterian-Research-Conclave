@@ -512,11 +512,11 @@ function prefab.weapon.railgun.TS(pos, rot, sca, isGhost, ghostIndex, ghostMat) 
 						name      = "Turret Barrel Center",
 						mesh      = "329-Turrets-9/Turret-9-Railgun",
 						materials = { "329_MT_arc_hull", "329_MT_arc_hull_dark", "329_MT_arc_teamGlow" },
-						position  = { 0, 0, -.5 },
+						position  = { 0, 0, -.65 },
 						rotation  = { 0, 0, 0 },
 						scale 	= { 1, 1, 1 },
 					},
-					{	name = "Turret Muzzle",	position = { 0, 0, -.5 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
+					{	name = "Turret Muzzle",	position = { 0, 0, -.65 },	rotation = { 0, 0, 0 },	scale = { 1, 1, 1 },	barrel = true,	},
 					{
 						name      = "Turret Barrel Top Left",
 						mesh      = "329-Turrets-9/Turret-9-Railgun",
