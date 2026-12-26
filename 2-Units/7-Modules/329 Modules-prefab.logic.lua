@@ -1,2 +1,2 @@
-prefab.part.module = {}
-prefab.weapon_info.module = {}
+-- prefab.part.module = {}
+-- prefab.weapon_info.module = {}
